@@ -77,8 +77,11 @@ h1#_top {
   color: var(--sl-color-white);
 }
 
-.sl-markdown-content h2 {
-  padding-top: 1rem;
+/* Rule above each section. Starlight wraps h2s in a heading wrapper
+   for the anchor link, so put the rule on the wrapper when it exists. */
+.sl-markdown-content > h2,
+.sl-markdown-content > .sl-heading-wrapper:has(> h2) {
+  padding-top: 1.25rem;
   border-top: 1px solid var(--sl-color-hairline-shade);
 }
 
@@ -243,6 +246,7 @@ textarea {
   padding-bottom: 0.375rem;
   border-bottom: 1px solid var(--sl-color-gray-4);
 }
+.dimension-groups > div,
 .dimension-groups dl {
   margin: 0;
 }
@@ -250,8 +254,17 @@ textarea {
   margin-top: 0.875rem;
   font-weight: 600;
 }
+.dimension-groups dt a {
+  color: var(--sl-color-white);
+  text-decoration: none;
+}
+.dimension-groups dt a:hover {
+  color: var(--sl-color-text-accent);
+  text-decoration: underline;
+}
 .dimension-groups dd {
   margin: 0.125rem 0 0;
+  margin-inline-start: 0;
   font-size: var(--sl-text-sm);
   line-height: 1.5;
   color: var(--sl-color-gray-2);

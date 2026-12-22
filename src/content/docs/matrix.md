@@ -25,11 +25,11 @@ head:
       }
 
       /* Level ramp: a rule above each level column that darkens from L0 to L3 */
-      .sl-markdown-content table th { border-top: 3px solid transparent; }
-      .sl-markdown-content table th:nth-child(2) { border-top-color: var(--sl-color-hairline); }
-      .sl-markdown-content table th:nth-child(3) { border-top-color: color-mix(in srgb, var(--sl-color-accent) 40%, transparent); }
-      .sl-markdown-content table th:nth-child(4) { border-top-color: color-mix(in srgb, var(--sl-color-accent) 70%, transparent); }
-      .sl-markdown-content table th:nth-child(5) { border-top-color: var(--sl-color-accent); }
+      .sl-markdown-content table thead th { border-top: 3px solid transparent; }
+      .sl-markdown-content table thead th:nth-child(2) { border-top-color: var(--sl-color-hairline); }
+      .sl-markdown-content table thead th:nth-child(3) { border-top-color: color-mix(in srgb, var(--sl-color-accent) 40%, transparent); }
+      .sl-markdown-content table thead th:nth-child(4) { border-top-color: color-mix(in srgb, var(--sl-color-accent) 70%, transparent); }
+      .sl-markdown-content table thead th:nth-child(5) { border-top-color: var(--sl-color-accent); }
 
       /* Narrow screens: one block per dimension, levels stacked with labels */
       @media (max-width: 768px) {
@@ -41,8 +41,8 @@ head:
           border: 1px solid var(--sl-color-hairline);
           margin: 1rem 0;
         }
-        .sl-markdown-content table td,
-        .sl-markdown-content table td:first-child {
+        .sl-markdown-content table tbody td,
+        .sl-markdown-content table tbody td:first-child {
           display: block;
           width: auto;
           border: none;
@@ -50,8 +50,8 @@ head:
           padding: 0.75rem 1rem;
           font-size: 0.9375rem;
         }
-        .sl-markdown-content table td:first-child { font-size: 1rem; }
-        .sl-markdown-content table td:last-child { border-bottom: none; }
+        .sl-markdown-content table tbody td:first-child { font-size: 1rem; }
+        .sl-markdown-content table tbody td:last-child { border-bottom: none; }
         .sl-markdown-content table td:not(:first-child)::before {
           display: block;
           font-family: var(--sl-font-mono);
