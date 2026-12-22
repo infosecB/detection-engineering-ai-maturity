@@ -42,7 +42,7 @@ The site is built with [Astro](https://astro.build) and [Starlight](https://star
 ├── public/
 │   └── assets/matrix.csv         # Machine-readable mirror of the matrix
 ├── src/
-│   ├── styles/custom.css         # Table tweaks
+│   ├── styles/custom.css         # Theme: palette, type, tables
 │   └── content/docs/
 │       ├── index.md              # Landing page
 │       ├── matrix.md             # The full 10x4 matrix
