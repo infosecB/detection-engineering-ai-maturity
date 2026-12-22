@@ -1,22 +1,16 @@
 ---
 title: Detection Engineering AI Maturity Framework
 description: A community framework for assessing how organizations apply AI and large language models across a detection engineering program.
+head:
+  - tag: title
+    content: Detection Engineering AI Maturity Framework
 ---
 
 A community framework for assessing how organizations apply AI and large language models across a detection engineering program, from the involved people, processes, and technology to detection ideation, authoring, testing, tuning, and continuous improvement.
 
-:::note[Inspired by and complementary to]
-- [Detection Engineering Maturity Matrix](https://detectionengineering.io) by Kyle Bailey
-- [Threat Detection Maturity Framework](https://github.com/haidermdost/Threat-Detection-Maturity-Framework) by Haider Dost
+Four maturity levels across ten dimensions (six Foundations plus four Detection Lifecycle). The full level-by-level criteria are in [The Matrix](./matrix/).
 
-These frameworks assess the maturity of the overall detection program. I highly recommend that all teams use them to help drive the foundational components of their detection engineering programs. This framework focuses specifically on the AI/LLM dimension of that program.
-:::
-
-## Framework overview
-
-Four maturity levels across ten dimensions (six Foundations plus four Detection Lifecycle).
-
-### Levels
+## Levels
 
 | | Name | Defining trait |
 |---|---|---|
@@ -27,25 +21,40 @@ Four maturity levels across ten dimensions (six Foundations plus four Detection 
 
 See [Maturity Levels](./levels/) for full definitions and characteristic signals.
 
-### Dimensions
+## Dimensions
 
-**Foundations**
-
-- [Strategy & Governance](./dimensions/strategy-governance/)
-- [People & Skills](./dimensions/people-skills/)
-- [Tooling & Infrastructure](./dimensions/tooling-infrastructure/)
-- [Data & Knowledge](./dimensions/data-knowledge/)
-- [Evaluation & QA](./dimensions/evaluation-qa/)
-- [Security, Privacy & Safety](./dimensions/security-privacy-safety/)
-
-**Detection Lifecycle**
-
-- [Detection Opportunity Ideation](./dimensions/detection-ideation/)
-- [Detection Authoring](./dimensions/detection-authoring/)
-- [Detection Testing & Validation](./dimensions/detection-testing/)
-- [Tuning, Coverage & Continuous Improvement](./dimensions/tuning-coverage/)
-
-See [The Matrix](./matrix/) for the full level-by-level criteria.
+<div class="dimension-groups">
+<div>
+<p class="group-label">Foundations</p>
+<dl>
+<dt><a href="./dimensions/strategy-governance/">Strategy &amp; Governance</a></dt>
+<dd>Leadership sponsorship, AI usage policy, model/vendor selection, risk acceptance, and ethics.</dd>
+<dt><a href="./dimensions/people-skills/">People &amp; Skills</a></dt>
+<dd>AI literacy of the Detection Engineering team, prompt design, oversight discipline, hiring criteria, and career paths.</dd>
+<dt><a href="./dimensions/tooling-infrastructure/">Tooling &amp; Infrastructure</a></dt>
+<dd>Models, IDE integrations, MCP servers, agent frameworks, observability, and sandboxing.</dd>
+<dt><a href="./dimensions/data-knowledge/">Data &amp; Knowledge</a></dt>
+<dd>RAG corpora, telemetry-as-context, prompt libraries, eval datasets, and rejected outputs.</dd>
+<dt><a href="./dimensions/evaluation-qa/">Evaluation &amp; QA</a></dt>
+<dd>Golden datasets, regression suites, hallucination tracking, drift monitoring, and red-team evals.</dd>
+<dt><a href="./dimensions/security-privacy-safety/">Security, Privacy &amp; Safety</a></dt>
+<dd>Prompt-injection defenses, data-egress controls, PII/secret redaction, output validation, and supply-chain risk.</dd>
+</dl>
+</div>
+<div>
+<p class="group-label">Detection Lifecycle</p>
+<dl>
+<dt><a href="./dimensions/detection-ideation/">Detection Opportunity Ideation</a></dt>
+<dd>AI-assisted sourcing and prioritization of detection ideas from threat intel, Incident Response post-mortems, red/purple team work, threat modeling, and attack-path analysis.</dd>
+<dt><a href="./dimensions/detection-authoring/">Detection Authoring</a></dt>
+<dd>AI-assisted detection drafting, refactoring, translation, and metadata authoring.</dd>
+<dt><a href="./dimensions/detection-testing/">Detection Testing &amp; Validation</a></dt>
+<dd>AI-assisted test generation, FP prediction, adversary emulation, and validation gating.</dd>
+<dt><a href="./dimensions/tuning-coverage/">Tuning, Coverage &amp; Continuous Improvement</a></dt>
+<dd>AI-driven tuning, coverage-gap analysis, and feedback loops from post-deploy outcomes.</dd>
+</dl>
+</div>
+</div>
 
 ## Using this framework
 
@@ -53,9 +62,18 @@ See [The Matrix](./matrix/) for the full level-by-level criteria.
 2. Score your organization against each dimension using the [Self-Assessment](./self-assessment/) guide.
 3. Identify gaps and prioritize the lowest-scoring dimensions that materially affect program safety.
 
-:::caution[It's important to balance your maturity levels]
+:::caution[Balance your maturity levels]
 A team at L3 in Detection Authoring with L0 in Evaluation & QA ships unsafe detections faster than a team at L1 across the board. Foundations gate Lifecycle.
 :::
+
+## Start with your detection program
+
+This framework is inspired by and complementary to two frameworks that assess the maturity of the overall detection program:
+
+- [Detection Engineering Maturity Matrix](https://detectionengineering.io) by Kyle Bailey
+- [Threat Detection Maturity Framework](https://github.com/haidermdost/Threat-Detection-Maturity-Framework) by Haider Dost
+
+I highly recommend that all teams use them to help drive the foundational components of their detection engineering programs. This framework focuses specifically on the AI/LLM dimension of that program.
 
 ## Why this framework exists
 

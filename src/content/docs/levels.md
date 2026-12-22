@@ -50,7 +50,7 @@ Individual engineers paste log lines, threat reports, or rule drafts into a publ
 
 > AI/LLMs are embedded in team workflows with shared tooling, RAG over organizational context, governance, and human-in-the-loop review.
 
-The team has sanctioned AI tools (an internal assistant, an IDE plugin, a chat application, or an MCP-enabled workflow) that's configured with organizational context: the detection schema, the style guide, prior detections, runbooks, telemetry shapes, and threat-intel feeds. Prompts and configurations are version-controlled and maintained in git. A written policy defines what data can be sent to which models. Outputs are reviewed by a human before they're merged or actioned.
+The team has sanctioned AI tools (an internal assistant, an IDE plugin, a chat application, or an MCP-enabled workflow) configured with organizational context: the detection schema, the style guide, prior detections, runbooks, telemetry shapes, and threat-intel feeds. Prompts and configurations are version-controlled and maintained in git. A written policy defines what data can be sent to which models. Outputs are reviewed by a human before they're merged or actioned.
 
 **Characteristic signals**
 
@@ -70,7 +70,7 @@ The team has sanctioned AI tools (an internal assistant, an IDE plugin, a chat a
 
 ## L3: Autonomous
 
-> Agentic systems propose, test, and ship detection content under guardrails. continuous quality control, regression testing, measurable ROI, and feedback loops.
+> Agentic systems propose, test, and ship detection content under guardrails, with continuous quality control, regression testing, measurable ROI, and feedback loops.
 
 Agents, not just assistants, act across a detection engineering program. A threat intelligence report, attack path analysis exercises, red team findings, or post-incident action items drop. An agent extracts TTPs, drafts candidate detections, generates tests, runs them in a validation environment, predicts false-positive rates against historical telemetry, and opens a PR. A human reviews, edits, and approves (or occasionally rejects) PRs. Production tuning, MITRE mapping, and coverage gap reporting are continuously maintained by agents. The system observes its own quality and improves: failed evals become new test cases, rejected PRs train better prompts.
 
