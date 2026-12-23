@@ -1,14 +1,30 @@
 import { defineConfig } from "astro/config";
 import starlight from "@astrojs/starlight";
 
+const site = "https://infosecb.github.io";
+const base = "/detection-engineering-ai-maturity";
+const ogImage = `${site}${base}/og-image.png`;
+const ogImageAlt =
+  "Detection Engineering AI Maturity Framework: four maturity levels, None, Experimental, Integrated and Autonomous, across ten dimensions.";
+
 export default defineConfig({
-  site: "https://infosecb.github.io",
-  base: "/detection-engineering-ai-maturity",
+  site,
+  base,
   integrations: [
     starlight({
       title: "Detection Engineering AI Maturity Framework",
       description:
         "A community framework for assessing AI/LLM use across a detection engineering program.",
+      head: [
+        // Link preview image for X, LinkedIn, Slack and other sites
+        { tag: "meta", attrs: { property: "og:image", content: ogImage } },
+        { tag: "meta", attrs: { property: "og:image:width", content: "1200" } },
+        { tag: "meta", attrs: { property: "og:image:height", content: "630" } },
+        { tag: "meta", attrs: { property: "og:image:alt", content: ogImageAlt } },
+        { tag: "meta", attrs: { name: "twitter:card", content: "summary_large_image" } },
+        { tag: "meta", attrs: { name: "twitter:image", content: ogImage } },
+        { tag: "meta", attrs: { name: "twitter:image:alt", content: ogImageAlt } },
+      ],
       social: [
         {
           icon: "github",
